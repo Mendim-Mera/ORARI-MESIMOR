@@ -5,9 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grafiku i testimeve</title>
 <meta name="theme-color" content="#0c0e14">
+<meta name="color-scheme" content="dark light">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="tema.js"></script>
+<link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="orari-plus.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#0c0e14;--surface:#141720;--surface2:#1c1f2d;--border:rgba(255,255,255,.09);--gold:#f0b429;--gold-dim:rgba(240,180,41,.13);--gold-glow:rgba(240,180,41,.28);--violet:#b69cff;--violet-dim:rgba(182,156,255,.12);--violet-glow:rgba(182,156,255,.32);--text:#eceaf4;--text-dim:#9b98aa;--text-faint:#5a5870}
@@ -377,5 +380,6 @@ $('pdfbtn').onclick=function(){
 drawClass();
 })();
 </script>
+<script>(function(){var b=document.querySelector(".back-link");if(b&&window.ORARI_TEMA){var t=ORARI_TEMA.button();t.style.float="right";b.parentNode.insertBefore(t,b.nextSibling);}})();</script>
 </body>
 </html>
